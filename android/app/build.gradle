@@ -113,11 +113,11 @@ android {
         applicationId 'com.digitalgoldfish.HAB'
         resValue 'string', 'app_name', 'Hot Air Bloon'
         buildConfigField 'String', 'APP_NAME', '"Hot Air Bloon"'
-        manifestPlaceholders = [
-                icon: (branding.toLowerCase() == 'unofficial' ? '@drawable/icon' : join('@drawable/icon', '_', branding.toLowerCase()))
+             manifestPlaceholders = [
+                icon: '@drawable/icon'
         ]
-        buildConfigField 'int', 'APP_ICON', (branding.toLowerCase() == 'unofficial' ? 'R.drawable.icon' : join('R.drawable.icon', '_', branding.toLowerCase()))
-
+        buildConfigField 'int', 'APP_ICON', 'R.drawable.icon'
+      
         versionCode getTouchHLEVersionCode()
         versionName join(getTouchHLEVersionName(), ' ', branding)
 
