@@ -534,7 +534,6 @@ public class MainActivity extends SDLActivity {
         return new String[] { "HyperHLE_apps/HotAirBloon.ipa", "--fps-limit=30" };
     }
 
-    }
 
     @Override
     public void onConfigurationChanged(Configuration configuration) {
