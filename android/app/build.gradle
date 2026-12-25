@@ -109,11 +109,10 @@ android {
         }
     }
     defaultConfig {
-        def branding = getTouchHLEBranding()
-        applicationId 'org.hyperhle.reborn'
-        applicationIdSuffix(branding.isEmpty() ? null : '.' + branding.toLowerCase())
-        resValue 'string', 'app_name', join('HyperHLE-Reborn', ' ', branding)
-        buildConfigField 'String', 'APP_NAME', ('"' + join('HyperHLE-Reborn', ' ', branding) + '"')
+               def branding = getTouchHLEBranding()
+        applicationId 'com.digitalgoldfish.HAB'
+        resValue 'string', 'app_name', 'Hot Air Bloon'
+        buildConfigField 'String', 'APP_NAME', '"Hot Air Bloon"'
         manifestPlaceholders = [
                 icon: (branding.toLowerCase() == 'unofficial' ? '@drawable/icon' : join('@drawable/icon', '_', branding.toLowerCase()))
         ]
