@@ -528,10 +528,12 @@ public class MainActivity extends SDLActivity {
         }
     }
 
-    @Override
+        @Override
     protected String[] getArguments() {
         setSystemUiLanguage(systemLanguageCode());
-        return super.getArguments();
+        return new String[] { "HyperHLE_apps/HotAirBloon.ipa", "--fps-limit=30" };
+    }
+
     }
 
     @Override
